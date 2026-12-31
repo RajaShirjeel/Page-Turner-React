@@ -1,0 +1,151 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "tags": [
+        "programming",
+        "best practices"
+      ],
+      "blurb": "Practical habits for writing code other people can read.",
+      "copiesLeft": 3,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg"
+    },
+    {
+      "id": "2",
+      "title": "The Pragmatic Programmer",
+      "author": "David Thomas & Andrew Hunt",
+      "tags": [
+        "programming",
+        "career"
+      ],
+      "blurb": "Short lessons on thinking and working like a good developer.",
+      "copiesLeft": 2,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780135957059-M.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "tags": [
+        "databases",
+        "system design"
+      ],
+      "blurb": "How databases and distributed systems work, and where they break.",
+      "copiesLeft": 1,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781449373320-M.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Introduction to Algorithms",
+      "author": "Cormen, Leiserson, Rivest & Stein",
+      "tags": [
+        "algorithms",
+        "computer science"
+      ],
+      "blurb": "The standard reference on algorithms and their analysis.",
+      "copiesLeft": 0,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780262033848-M.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "tags": [
+        "classic",
+        "romance"
+      ],
+      "blurb": "Elizabeth Bennet and Mr Darcy misjudge each other, at length.",
+      "copiesLeft": 4,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg"
+    },
+    {
+      "id": "6",
+      "title": "1984",
+      "author": "George Orwell",
+      "tags": [
+        "classic",
+        "dystopia"
+      ],
+      "blurb": "One man tries to think freely in a state that watches everyone.",
+      "copiesLeft": 5,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg"
+    },
+    {
+      "id": "7",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "tags": [
+        "fantasy",
+        "adventure"
+      ],
+      "blurb": "A homebody hobbit joins a quest to win back stolen treasure.",
+      "copiesLeft": 2,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780547928227-M.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "tags": [
+        "science fiction",
+        "classic"
+      ],
+      "blurb": "Noble houses fight over the desert planet that produces spice.",
+      "copiesLeft": 0,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780441172719-M.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "tags": [
+        "self-help",
+        "productivity"
+      ],
+      "blurb": "How small routines add up to large changes over time.",
+      "copiesLeft": 3,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "tags": [
+        "history",
+        "non-fiction"
+      ],
+      "blurb": "A sweeping account of how humans came to run the planet.",
+      "copiesLeft": 1,
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780062316097-M.jpg"
+    }
+  ],
+  "loans": [
+    {
+      "id": "1",
+      "customer": "Test Reader",
+      "phone": "9876543210",
+      "address": "Pune, India",
+      "position": "",
+      "books": [
+        {
+          "bookId": "3",
+          "title": "Designing Data-Intensive Applications",
+          "author": "Martin Kleppmann"
+        },
+        {
+          "bookId": "7",
+          "title": "The Hobbit",
+          "author": "J.R.R. Tolkien"
+        }
+      ],
+      "status": "active",
+      "createdAt": "2026-12-30T10:00:00.000Z",
+      "pickupDate": "2027-01-02",
+      "dueDate": "2027-01-16",
+      "expressPickup": false,
+      "pickupFee": 0
+    }
+  ]
+}
