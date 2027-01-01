@@ -6,11 +6,13 @@ import Catalog from "./features/catalog/Catalog";
 import Loan from "./features/loan/Loan";
 import NotFound from "./ui/NotFound";
 import CreateLoan from "./features/loan/CreateLoan";
+import ErrorPage from "./ui/ErrorPage";
 import catalogLoader from "./features/catalog/CatalogLoader";
-
 const router = createBrowserRouter([
   {
     element: <AppLayout />,
+    errorElement: <ErrorPage />,
+
     children: [
       { path: "/", element: <Home /> },
       { path: "/basket", element: <Basket /> },
@@ -18,6 +20,7 @@ const router = createBrowserRouter([
         path: "/catalog",
         element: <Catalog />,
         loader: catalogLoader,
+        errorElement: <ErrorPage />,
       },
       { path: "/loan/:id", element: <Loan /> },
       { path: "/checkout", element: <CreateLoan /> },
