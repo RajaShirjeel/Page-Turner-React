@@ -1,11 +1,12 @@
 import { useLoaderData } from "react-router";
+import BookItem from "./BookItem";
 
 export default function Catalog() {
   const { books } = useLoaderData();
   return (
-    <ul>
+    <ul className="grid grid-cols-2 gap-5 md:grid-cols-5">
       {books.map((book) => (
-        <li key={book.id}>{book.title}</li>
+        <BookItem book={book} key={book.id} />
       ))}
     </ul>
   );
